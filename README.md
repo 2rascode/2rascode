@@ -92,9 +92,6 @@ Tecnologias presentes nos meus projetos ou que estou explorando. Cada etiqueta a
   <a href="https://github.com/2rascode?tab=repositories"><img src="./assets/chrome/all-repos.png" width="198" alt="Explorar todos os repositórios públicos" /></a>
   <br />
   <br />
-  <em>Transformando ideias em sistemas autônomos, locais e aplicáveis.</em>
-  <br />
-  <br />
   <a href="https://github.com/2rascode">@2rascode</a>
   <br />
   <img src="./assets/chrome/footer.png" width="100%" alt="" />
